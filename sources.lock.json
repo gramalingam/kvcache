@@ -1,0 +1,20 @@
+{
+  "onnx": {
+    "url": "https://github.com/gramalingam/onnx.git",
+    "branch": "gramalingam-kvcache",
+    "revision": "4443045c53d13a8d3157fcbd2cd5e52450a0784b",
+    "reference_wheel_sha256": "03029ba7a488ee71bc1ad2f4647a695097e1eca95fb56000e52c89218482f744"
+  },
+  "onnxruntime": {
+    "url": "https://github.com/microsoft/onnxruntime.git",
+    "branch": "gramalingam-rama/kvcache",
+    "revision": "f72121a57a33779cf8ce6161314bb7dd32d90e30",
+    "executable_revision": "11a522b835ee41b53c6d293a35c7c7135e2dfd5d",
+    "reference_wheel_sha256": "ab1fc5ef214e69ce17ee566fec58ffe1a4a8bf4d0965cc97513cc1c9cd0205d4"
+  },
+  "mobius": {
+    "url": "https://github.com/onnxruntime/mobius.git",
+    "branch": "gramalingam-kvcache",
+    "revision": "e7f35a3ed8eb0c98558680bd7523f4318f522343"
+  }
+}
